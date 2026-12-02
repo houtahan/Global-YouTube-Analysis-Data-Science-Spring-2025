@@ -109,4 +109,71 @@ CAvideos.csv
 JPvideos.csv
 KRvideos.csv
 RUvideos.csv
-MXvideos
+MXvideos.csv
+
+US_category_id.json
+GB_category_id.json
+DE_category_id.json
+IN_category_id.json
+FR_category_id.json
+CA_category_id.json
+JP_category_id.json
+KR_category_id.json
+RU_category_id.json
+MX_category_id.json
+```
+
+## Repository Contents
+
+| File | Description |
+|---|---|
+| `Document.pdf` | Original Data Science assignment instructions |
+| `YouTube-Videos-Analysis.ipynb` | Jupyter Notebook containing the analysis, code, and visualizations |
+| `YouTube-Videos-Analysis-Report.pdf` | Written report presenting the methodology, findings, visualizations, and conclusions |
+
+## How to Run
+
+### 1. Install Dependencies
+
+Make sure Python and Jupyter Notebook are installed.
+
+Install the required Python packages:
+
+```bash
+pip install pandas numpy matplotlib seaborn scipy jupyter
+```
+
+### 2. Prepare the Dataset
+
+Download the original YouTube trending-video dataset and its category metadata files.
+
+Place all ten CSV files and their corresponding JSON files in the notebook's working directory.
+
+### 3. Run the Notebook
+
+Launch Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
+Open `YouTube-Videos-Analysis.ipynb` and execute the cells in order.
+
+## Key Limitations
+
+- The dataset contains trending-video records only, rather than all uploaded YouTube videos. Therefore, the analysis describes patterns within trending records and cannot directly estimate the probability of a video becoming trending.
+- Some videos appear in multiple trending-date records, which may affect aggregate engagement calculations.
+- Country-level comparisons based on total views can be influenced by differences in dataset sizes.
+- The analysis is observational and does not establish causal relationships between video characteristics and engagement.
+- The statistical results should be interpreted in the context of the assumptions and limitations of the implemented tests.
+
+## Academic Information
+
+- **Course:** Data Science
+- **Project:** Second Assignment – YouTube Videos Analysis
+- **Semester:** Spring 2025
+- **Project Focus:** Exploratory Data Analysis, Statistical Analysis, and Data Visualization
+
+---
+
+This project was completed as part of the Data Science course and demonstrates practical experience in exploratory data analysis, statistical testing, cross-country data comparison, and communicating data-driven insights through visualization.
